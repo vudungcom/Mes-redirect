@@ -1,2 +1,2 @@
 // ===== LINK MES HIEN TAI - moi lan doi link tunnel chi sua dong nay =====
-window.MES_TARGET = "https://tin-demand-post-contracts.trycloudflare.com";
+window.MES_TARGET = "https://image-salary-curtis-prev.trycloudflare.com";
